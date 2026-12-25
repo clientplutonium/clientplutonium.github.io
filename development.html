@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Plutonium Client — Development</title>
+  <link rel="icon" type="image/x-icon" href="assets/icon.ico">
+  <meta name="description" content="Development notes, third-party credits, and inspirations for Plutonium Client.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;0,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/changelog.css">
+</head>
+<body>
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="index.html#top"><img src="assets/logo.png" alt="Plutonium"></a>
+      <a class="l" href="features.html">Features</a>
+      <a class="l" href="installation.html">Installation</a>
+      <a class="l" href="changelog.html">Changelog</a>
+      <a class="l is-active" href="development.html" aria-current="page">Development</a>
+      <a class="btn" data-dl target="_blank" href="https://github.com/axlwhoo/plutonium-client/releases">Download</a>
+    </div>
+  </nav>
+
+  <main class="doc-main" id="top">
+    <div class="wrap doc-layout">
+      <article class="doc-article">
+        <h1>Development</h1>
+        <p class="doc-sub">Development notes, third-party credits, and inspirations.</p>
+
+        <section id="overview">
+          <h2>1. Overview</h2>
+          <p><strong>“Plutonium”</strong> is a Fabric-based utility client built for anarchy servers, designed around modular toggles, profile and config management, proxy routing, and a customizable ClickGUI for Minecraft Java Edition 26.3.</p>
+          <p>Development focuses on keeping day-to-day setup practical—clean category layouts, quick module search, keybind capture, and straightforward installation.</p>
+        </section>
+
+        <section id="credits">
+          <h2>2. Credits &amp; Third-Party Notice</h2>
+          <p>Not everything inside Plutonium was written from scratch. Parts of the client rely on open-source projects, libraries, modules, and addons developed by other contributors:</p>
+          <ul>
+            <li><strong>MeteorDevelopment</strong> — Starscript.</li>
+            <li><strong>Cabaletta</strong> — Baritone.</li>
+            <li><strong>FlexCoral, seasnail8169, and Cloudburst</strong> — Meteor Villager Roller addon.</li>
+            <li><strong>Avanatiker and beanbag44</strong> — Certain client modules, including HighwayBuilder and Scaffold.</li>
+            <li><strong>VidTu and The-Fireplace</strong> — In-Game Account Switcher.</li>
+          </ul>
+        </section>
+
+                        <section id="inspirations">
+          <h2>3. Inspirations</h2>
+          <p>The module settings windows take inspiration from <strong>Meteor Client</strong>. Instead of opening options inside the same ClickGUI column, it uses a separate window, which makes settings easier to read and change.</p>
+          <p>The HUD also started with ideas from <strong>Meteor Client</strong> because its layout is simple and easy for new players to understand. For the ClickGUI itself, the main inspiration was <strong>Mio Client</strong>, especially for its compact look and layout.</p>
+        </section>
+      </article>
+
+      <aside class="doc-toc" aria-label="On this page">
+        <p class="doc-toc-title">On this page</p>
+        <a href="#overview">1. Overview</a>
+        <a href="#credits">2. Credits &amp; Notice</a>
+        <a href="#inspirations">3. Inspirations</a>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="ft-top">
+        <div class="ft-brand">
+          <a class="logo" href="index.html#top"><img src="assets/logo.png" alt="Plutonium"></a>
+          <p>A client built for anarchy.</p>
+          <div class="ft-socials" aria-label="Social links">
+            <a href="https://github.com/axlwhoo/plutonium-client" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.47.11-3.06 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.83 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.59.23 2.77.11 3.06.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.4-5.27 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/>
+              </svg>
+            </a>
+            <a href="https://discord.com/users/1398350294420820061" target="_blank" rel="noopener noreferrer" aria-label="Discord">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M20.32 4.37a19.79 19.79 0 0 0-4.88-1.51.07.07 0 0 0-.08.04c-.21.37-.44.86-.6 1.24a18.27 18.27 0 0 0-5.48 0 12.64 12.64 0 0 0-.61-1.24.08.08 0 0 0-.08-.04 19.74 19.74 0 0 0-4.88 1.51.07.07 0 0 0-.03.03C.53 9.04-.32 13.58.1 18.06a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 5.99 3.03.08.08 0 0 0 .08-.03c.46-.63.87-1.3 1.22-2a.08.08 0 0 0-.04-.11 13.1 13.1 0 0 1-1.87-.89.08.08 0 0 1-.01-.13c.13-.09.25-.19.37-.29a.08.08 0 0 1 .08-.01c3.92 1.79 8.17 1.79 12.04 0a.08.08 0 0 1 .08.01c.12.1.25.2.37.29a.08.08 0 0 1-.01.13c-.6.35-1.22.65-1.87.89a.08.08 0 0 0-.04.11c.36.7.77 1.37 1.22 2a.08.08 0 0 0 .08.03 19.83 19.83 0 0 0 6-3.03.08.08 0 0 0 .03-.06c.5-5.17-.83-9.67-3.54-13.66a.06.06 0 0 0-.03-.03ZM8.02 15.33c-1.18 0-2.15-1.08-2.15-2.41 0-1.33.95-2.42 2.15-2.42 1.21 0 2.17 1.1 2.15 2.42 0 1.33-.95 2.41-2.15 2.41Zm7.97 0c-1.18 0-2.15-1.08-2.15-2.41 0-1.33.95-2.42 2.15-2.42 1.21 0 2.17 1.1 2.15 2.42 0 1.33-.94 2.41-2.15 2.41Z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="ft-cols">
+          <div class="ft-col">
+            <h3>Client</h3>
+            <a href="features.html">Features</a>
+            <a href="index.html#screenshots">Screenshots</a>
+            <a target="_blank" href="https://github.com/axlwhoo/plutonium-client/releases">Download</a>
+          </div>
+          <div class="ft-col">
+            <h3>Support</h3>
+            <a href="installation.html">Installation</a>
+            <a href="faq.html">FAQ</a>
+          </div>
+          <div class="ft-col">
+            <h3>Project</h3>
+            <a href="changelog.html">Changelog</a>
+            <a href="development.html">Development</a>
+            <a href="starscript.html">Starscript</a>
+          </div>
+        </div>
+      </div>
+      <div class="ft-bottom">
+        <p>Not affiliated with Mojang Studios or Microsoft.</p>
+        <div class="lang" role="radiogroup" aria-label="Language"><label><input type="radio" name="lang" value="en" checked><span>EN</span></label><label><input type="radio" name="lang" value="es"><span>ES</span></label></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (() => {
+      const links = [...document.querySelectorAll('.doc-toc a')];
+      const parts = links.map(a => document.querySelector(a.getAttribute('href')));
+      let locked = false;
+      const mark = i => links.forEach((a, n) => a.classList.toggle('is-current', n === i));
+      function update() {
+        if (locked) return;
+        const max = document.documentElement.scrollHeight - innerHeight;
+        const line = 120 + (innerHeight - 140) * (max > 0 ? scrollY / max : 0);
+        let current = 0;
+        parts.forEach((p, i) => { if (p.getBoundingClientRect().top <= line) current = i; });
+        mark(current);
+      }
+      links.forEach((a, i) => a.addEventListener('click', () => { locked = true; mark(i); }));
+      ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(t =>
+        addEventListener(t, e => { if (!e.target.closest?.('.doc-toc')) locked = false; }, { passive: true }));
+      addEventListener('scroll', update, { passive: true });
+      addEventListener('resize', update);
+      update();
+    })();
+  </script>
+  <script src="js/i18n.js" defer></script>
+</body>
+</html>
